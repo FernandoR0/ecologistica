@@ -5,9 +5,9 @@ import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { chromium } from '@playwright/test';
 
-// Carpeta fija: docs/03 Inplementación/Sprint 4/evidencias/local-AAAAMMDD (fecha de la corrida)
+// Carpeta fija: docs/03 Implementación/Sprint 4/evidencias/local-AAAAMMDD (fecha de la corrida)
 const fecha = new Date().toISOString().slice(0, 10).replaceAll('-', '');
-const destino = resolve('..', 'docs', '03 Inplementación', 'Sprint 4', 'evidencias', `local-${fecha}`);
+const destino = resolve('..', 'docs', '03 Implementación', 'Sprint 4', 'evidencias', `local-${fecha}`);
 mkdirSync(destino, { recursive: true });
 
 const r = JSON.parse(readFileSync(join('test-results', 'results.json'), 'utf8'));

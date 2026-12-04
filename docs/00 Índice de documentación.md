@@ -13,7 +13,7 @@ documento están en el [README principal](../README.md#documentación-por-fases)
 | 3. Implementación | `03 Implementación/Sprint 1/` y `Sprint 2/` | 01 Informe de estado · 02 Registro de impedimentos · 03 Revisión del sprint · 04 Retrospectiva |
 | | `03 Implementación/Sprint 03/` | 01 Revisión del sprint · 02 Retrospectiva · 03 Calidad de código (SonarQube) · 04 OWASP · 05 WCAG |
 | | `03 Implementación/reduccion del impacto ambiental/` | Inspección 04: 01 Informe de reducción del impacto ambiental · 02 Estándares de ingeniería de software |
-| | `03 Inplementación/Sprint 4/` | Inspección 05: 01 Revisión del sprint · 02 Retrospectiva · 03 Análisis Playwright · 04 Usabilidad |
+| | `03 Implementación/Sprint 4/` | Inspección 05: 01 Revisión del sprint · 02 Retrospectiva · 03 Análisis Playwright · 04 Usabilidad |
 | 4. Cierre | `04 Cierre/` | [01 Reporte de estado](<04 Cierre/01 Reporte de Estado V_1_0_0.md>) · [02 Reporte de variación](<04 Cierre/02 Reporte de Variación V_1_0_0.md>) · [03 Valor ganado (EVM)](<04 Cierre/03 Reporte de Análisis de Valor Ganado - EVM V_1_0_0.md>) · [04 Tableros de control híbridos](<04 Cierre/04 Tableros de Control - Híbridos V_1_0_0.md>) · [05 Radiadores de información](<04 Cierre/05 Radiadores de Información V_1_0_0.md>) · [06 Reporte final](<04 Cierre/06 Reporte Final del Proyecto V_1_0_0.md>) · [07 Lecciones aprendidas](<04 Cierre/07 Reporte Final de Lecciones Aprendidas V_1_0_0.md>) |
 | Anexos | `06 Anexos/` | Manual de usuario y de administrador · evidencias de los sprints 1 a 3 |
 

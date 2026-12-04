@@ -66,7 +66,7 @@ EcoLogística es la plataforma web que resuelve ese problema:
       - Quality Gate de SonarCloud en verde y 0 violaciones WCAG.
       - Motor: 150/15 resuelto en 30 s.
     - **Validación:** cinco usuarios reales en producción (tres planificadores y dos repartidores) dieron un SUS de
-      84,5, grado A+ ([04 Usabilidad](<../03 Inplementación/Sprint 4/04 Usabilidad V_1_0_0.md>)).
+      84,5, grado A+ ([04 Usabilidad](<../03 Implementación/Sprint 4/04 Usabilidad V_1_0_0.md>)).
   - **Requisitos eximidos o variaciones:**
     - **Tráfico en tiempo real:** queda fuera del alcance; requiere convenio con Waze o Google y se reemplazó por un
       perfil horario de hora punta.

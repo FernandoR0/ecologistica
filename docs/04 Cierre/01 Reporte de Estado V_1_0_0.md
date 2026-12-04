@@ -62,8 +62,8 @@
   pedido cancelado que seguía dentro de su ruta (resuelto con la re-optimización al cancelar).
 - **Comentarios relevantes:** la Inspección 05 obtuvo nota 19 (14 de 15 puntos de la rúbrica); las tres observaciones
   (historias en la revisión, acciones de proceso en la retrospectiva y explicación del código de los workflows) quedaron
-  atendidas en la [revisión V_1_1_0](<../03 Inplementación/Sprint 4/01 Revisión del Sprint V_1_1_0.md>) y la
-  [retrospectiva V_1_1_0](<../03 Inplementación/Sprint 4/02 Retrospectiva del Sprint V_1_1_0.md>).
+  atendidas en la [revisión V_1_1_0](<../03 Implementación/Sprint 4/01 Revisión del Sprint V_1_1_0.md>) y la
+  [retrospectiva V_1_1_0](<../03 Implementación/Sprint 4/02 Retrospectiva del Sprint V_1_1_0.md>).
 
 ---
 

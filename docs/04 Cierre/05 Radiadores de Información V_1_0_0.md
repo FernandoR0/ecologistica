@@ -94,7 +94,7 @@ para un equipo de una sola persona.
   [Sprint 1](<../03 Implementación/Sprint 1/04 Retrospectiva del Sprint V_1_1_0.md>),
   [Sprint 2](<../03 Implementación/Sprint 2/04 Retrospectiva del Sprint V_1_1_0.md>),
   [Sprint 3](<../03 Implementación/Sprint 03/02 Retrospectiva del Sprint V_1_1_0.md>) y
-  [Sprint 4](<../03 Inplementación/Sprint 4/02 Retrospectiva del Sprint V_1_1_0.md>).
+  [Sprint 4](<../03 Implementación/Sprint 4/02 Retrospectiva del Sprint V_1_1_0.md>).
 - **Lo que funcionó bien:**
   - CI desde el primer sprint, con una prueba automática por cada criterio de aceptación.
   - El motor de rutas como módulo puro.

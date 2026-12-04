@@ -225,7 +225,7 @@ cd backend && python -m scripts.prueba_carga 30 5       # 150 pedidos y 15 vehí
 cd frontend && E2E_PYTHON=python npx playwright test    # 28 pruebas E2E por navegador en Chromium, Firefox y WebKit
 ```
 
-Resultados del Sprint 4: [análisis Playwright](docs/03%20Inplementaci%C3%B3n/Sprint%204/03%20Analisis%20PlayWrigth%20V_1_0_0.md)
+Resultados del Sprint 4: [análisis Playwright](docs/03%20Implementaci%C3%B3n/Sprint%204/03%20Analisis%20PlayWrigth%20V_1_0_0.md)
 (75/75 en local y 36/36 contra producción el 19/11/2026). El 20/11/2026, con las mejoras de la prueba de usabilidad,
 la suite creció a 84/84 (28 casos por navegador).
 
@@ -304,10 +304,10 @@ Cada documento tiene un enlace de regreso a este README. Resumen de carpetas en 
 
 ### Sprint 4 (Inspección 05)
 
-- [01 Revisión del Sprint V_1_1_0](docs/03%20Inplementaci%C3%B3n/Sprint%204/01%20Revisi%C3%B3n%20del%20Sprint%20V_1_1_0.md)
-- [02 Retrospectiva del Sprint V_1_1_0](docs/03%20Inplementaci%C3%B3n/Sprint%204/02%20Retrospectiva%20del%20Sprint%20V_1_1_0.md)
-- [03 Analisis PlayWrigth V_1_0_0](docs/03%20Inplementaci%C3%B3n/Sprint%204/03%20Analisis%20PlayWrigth%20V_1_0_0.md)
-- [04 Usabilidad V_1_0_0](docs/03%20Inplementaci%C3%B3n/Sprint%204/04%20Usabilidad%20V_1_0_0.md)
+- [01 Revisión del Sprint V_1_1_0](docs/03%20Implementaci%C3%B3n/Sprint%204/01%20Revisi%C3%B3n%20del%20Sprint%20V_1_1_0.md)
+- [02 Retrospectiva del Sprint V_1_1_0](docs/03%20Implementaci%C3%B3n/Sprint%204/02%20Retrospectiva%20del%20Sprint%20V_1_1_0.md)
+- [03 Analisis PlayWrigth V_1_0_0](docs/03%20Implementaci%C3%B3n/Sprint%204/03%20Analisis%20PlayWrigth%20V_1_0_0.md)
+- [04 Usabilidad V_1_0_0](docs/03%20Implementaci%C3%B3n/Sprint%204/04%20Usabilidad%20V_1_0_0.md)
 
 ### Estado de los workflows del Sprint 4
 
