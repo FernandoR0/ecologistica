@@ -36,6 +36,7 @@
 | Variación del Costo (CV = EV - AC) | −216,60 | −471,60 | −255,00 |
 | Índice de Desempeño del Cronograma (SPI = EV / PV) | 0,60 | 0,98 (0,9786) | 1,00 |
 | Índice de Desempeño del Costo (CPI = EV / AC) | 0,37 | 0,89 (0,8926) | 0,94 (0,9370) |
+| Índice Costo-Cronograma (CSI = SPI × CPI) | 0,22 | 0,87 (0,8735) | 0,94 (0,9370) |
 
 **Interpretación.** El periodo actual se ve mal en los índices (SPI 0,60 y CPI 0,37) porque el cierre es corto y al
 corte ya se gastaron 35 h mientras solo se ganó el 60 % de su valor; el video y la sustentación concentran el 40 %
@@ -89,6 +90,19 @@ Con CPI = 0,892574 y SPI = 0,978621 (CPI × SPI = 0,873492):
   castiga dos veces trabajo que ya terminó. Con el EAC elegido, la variación a la conclusión es
   VAC = 4 004,00 − 4 488,00 = −USD 484,00, apenas USD 3,52 por encima del presupuesto total con reserva. Por eso la
   acción correctiva es terminar el video en no más de 10 horas (ETC ≤ USD 94,48 a USD 9 por hora).
+
+**Métricas complementarias.**
+
+| Indicador | Cálculo | Resultado | Lectura |
+|---|---|--:|---|
+| ETC (estimación hasta la conclusión = EAC − AC) | 4 488,00 − 4 390,00 | USD 98,00 | Lo que costaría terminar al ritmo actual |
+| VAC (variación a la conclusión = BAC − EAC) | 4 004,00 − 4 488,00 | −USD 484,00 | Sobrecosto final esperado frente al BAC |
+| TCPI sobre el BAC = (BAC − EV) / (BAC − AC) | 85,60 / (4 004,00 − 4 390,00) | No aplica (−0,22) | El AC ya superó el BAC: no hay forma de terminar dentro de él |
+| TCPI sobre el presupuesto total = (BAC − EV) / (4 484,48 − AC) | 85,60 / 94,48 | 0,91 | Para no pasar del presupuesto con reserva, lo que falta debe hacerse con un CPI de al menos 0,91, mejor que el 0,89 actual |
+| TCPI sobre el EAC = (BAC − EV) / (EAC − AC) | 85,60 / 98,00 | 0,87 | Rendimiento que supone el EAC seleccionado |
+
+El TCPI resume la decisión del cierre. Terminar dentro del presupuesto total exige trabajar un poco mejor que hasta
+ahora (0,91 frente a 0,89). Es posible solo si el video se graba con el guion ya preparado y sin rehacer tomas.
 
 ---
 

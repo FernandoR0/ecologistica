@@ -44,6 +44,8 @@ Kanban es la captura real del tablero de Jira.
 | Fernando Chaupis (Product Owner, Scrum Master y Developer) | 🙂 Bien | 🙂 Bien | 😐 Regular | 😫 → 🙂 Estresado al inicio, bien al cierre |
 | Equipo (1 integrante) | 🙂 | 🙂 | 😐 | 😫 → 🙂 |
 
+![Mood Chart](evidencias/08-mood-chart.png)
+
 **Interpretación del clima laboral:**
 
 - **Sprints 1 y 2:** terminaron exactamente lo comprometido y el ánimo fue estable.
