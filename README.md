@@ -31,7 +31,7 @@ https://ecologistica-api-r17u.onrender.com/docs
 10. [Despliegue](#despliegue) (incluye [GitHub Codespaces](#probar-en-github-codespaces))
 11. [Pruebas y calidad](#pruebas-y-calidad)
 12. [Video explicativo](#video-explicativo)
-13. [Documentación por fases](#documentación-por-fases) · [Fase 01: Inicio](#fase-01-inicio-del-proyecto) · [Fase 02: Planificación](#fase-02-planificación-del-proyecto) · [Fase 03: Implementación](#fase-03-implementación) · [Sprint 4](#sprint-4-inspección-05)
+13. [Documentación por fases](#documentación-por-fases) · [Fase 01: Inicio](#fase-01-inicio-del-proyecto) · [Fase 02: Planificación](#fase-02-planificación-del-proyecto) · [Fase 03: Implementación](#fase-03-implementación) · [Sprint 4](#sprint-4-inspección-05) · [Fase 04: Cierre](#fase-04-cierre-del-proyecto)
 14. [Versionamiento](#versionamiento)
 15. [Licencia](#licencia)
 
@@ -312,6 +312,19 @@ Cada documento tiene un enlace de regreso a este README. Resumen de carpetas en 
 ### Estado de los workflows del Sprint 4
 
 [![CI](https://github.com/FernandoR0/ecologistica/actions/workflows/ci.yml/badge.svg)](https://github.com/FernandoR0/ecologistica/actions/workflows/ci.yml) [![Tests](https://github.com/FernandoR0/ecologistica/actions/workflows/tests.yml/badge.svg)](https://github.com/FernandoR0/ecologistica/actions/workflows/tests.yml) [![Deploy a producción](https://github.com/FernandoR0/ecologistica/actions/workflows/deploy-production.yml/badge.svg)](https://github.com/FernandoR0/ecologistica/actions/workflows/deploy-production.yml)
+
+## Fase 04: Cierre del Proyecto
+
+Corte al 04/12/2026: 102 de 102 SP terminados, SPI 0,98, CPI 0,89 y EAC de USD 4 488,00 frente a un presupuesto total
+de USD 4 484,48.
+
+- [01 Reporte de Estado V_1_0_0](docs/04%20Cierre/01%20Reporte%20de%20Estado%20V_1_0_0.md)
+- [02 Reporte de Variación V_1_0_0](docs/04%20Cierre/02%20Reporte%20de%20Variaci%C3%B3n%20V_1_0_0.md)
+- [03 Reporte de Análisis de Valor Ganado - EVM V_1_0_0](docs/04%20Cierre/03%20Reporte%20de%20An%C3%A1lisis%20de%20Valor%20Ganado%20-%20EVM%20V_1_0_0.md)
+- [04 Tableros de Control - Híbridos V_1_0_0](docs/04%20Cierre/04%20Tableros%20de%20Control%20-%20H%C3%ADbridos%20V_1_0_0.md)
+- [05 Radiadores de Información V_1_0_0](docs/04%20Cierre/05%20Radiadores%20de%20Informaci%C3%B3n%20V_1_0_0.md)
+- [06 Reporte Final del Proyecto V_1_0_0](docs/04%20Cierre/06%20Reporte%20Final%20del%20Proyecto%20V_1_0_0.md)
+- [07 Reporte Final de Lecciones Aprendidas V_1_0_0](docs/04%20Cierre/07%20Reporte%20Final%20de%20Lecciones%20Aprendidas%20V_1_0_0.md)
 
 ## Anexos
 

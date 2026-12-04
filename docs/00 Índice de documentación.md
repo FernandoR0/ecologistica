@@ -14,6 +14,7 @@ documento están en el [README principal](../README.md#documentación-por-fases)
 | | `03 Implementación/Sprint 03/` | 01 Revisión del sprint · 02 Retrospectiva · 03 Calidad de código (SonarQube) · 04 OWASP · 05 WCAG |
 | | `03 Implementación/reduccion del impacto ambiental/` | Inspección 04: 01 Informe de reducción del impacto ambiental · 02 Estándares de ingeniería de software |
 | | `03 Inplementación/Sprint 4/` | Inspección 05: 01 Revisión del sprint · 02 Retrospectiva · 03 Análisis Playwright · 04 Usabilidad |
+| 4. Cierre | `04 Cierre/` | [01 Reporte de estado](<04 Cierre/01 Reporte de Estado V_1_0_0.md>) · [02 Reporte de variación](<04 Cierre/02 Reporte de Variación V_1_0_0.md>) · [03 Valor ganado (EVM)](<04 Cierre/03 Reporte de Análisis de Valor Ganado - EVM V_1_0_0.md>) · [04 Tableros de control híbridos](<04 Cierre/04 Tableros de Control - Híbridos V_1_0_0.md>) · [05 Radiadores de información](<04 Cierre/05 Radiadores de Información V_1_0_0.md>) · [06 Reporte final](<04 Cierre/06 Reporte Final del Proyecto V_1_0_0.md>) · [07 Lecciones aprendidas](<04 Cierre/07 Reporte Final de Lecciones Aprendidas V_1_0_0.md>) |
 | Anexos | `06 Anexos/` | Manual de usuario y de administrador · evidencias de los sprints 1 a 3 |
 
 La API se documenta con OpenAPI en `/docs` (Swagger) de la propia aplicación. El backlog, los sprints y la versión
@@ -28,5 +29,6 @@ La API se documenta con OpenAPI en `/docs` (Swagger) de la propia aplicación. E
 |---|---|---|---|
 | 1.0.0 | 13/11/2026 | Fernando Rodrigo Chaupis Espinoza | Índice inicial por fases |
 | 1.1.0 | 20/11/2026 | Fernando Rodrigo Chaupis Espinoza | Carpetas vigentes según las consignas (Sprint 03, Inspección 04 y Sprint 4), backlog en Jira y anexos depurados |
+| 1.2.0 | 04/12/2026 | Fernando Rodrigo Chaupis Espinoza | Fase de cierre: 7 reportes de `04 Cierre` con enlaces directos |
 
 [← Volver al README Principal](../README.md)
