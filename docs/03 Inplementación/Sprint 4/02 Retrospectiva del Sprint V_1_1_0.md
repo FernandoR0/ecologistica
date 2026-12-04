@@ -56,12 +56,12 @@ El despliegue depende de cuentas externas (Render y Vercel) que debieron prepara
 
 | Acción | Responsable | Métrica de seguimiento | Fecha |
 |---|---|---|---|
-| Revisar enunciado, consigna y rúbrica al planificar el cierre | Fernando Chaupis | 0 requisitos descubiertos después de planificar | 21/11/2026 |
-| Completar la encuesta SUS con 5 o más participantes | Fernando Chaupis | n ≥ 5 respuestas registradas en la aplicación (cumplida: n = 5, SUS 84,5) | 20/11/2026 |
-| Repetir el SUS con 3 nuevos planificadores sobre la versión con límites de flota y formato de hora | Fernando Chaupis | Promedio del perfil Planificador ≥ 80 (hoy 78,3) | 03/12/2026 |
-| Mantener verdes los 3 workflows en `main` | Fernando Chaupis | 100 % de ejecuciones en verde por semana | Hasta el 04/12/2026 |
-| Revisar el monitoreo de producción cada 6 horas | Fernando Chaupis | Disponibilidad ≥ 99,5 % en el historial de `tests.yml` | Hasta el 04/12/2026 |
-| Documentar el avance diario en Jira | Fernando Chaupis | Tablero actualizado todos los días del periodo de cierre | Hasta el 04/12/2026 |
+| Proceso de planificación: contrastar el backlog con el enunciado, la consigna y la rúbrica en la reunión de planificación, antes de comprometer historias | Fernando Chaupis | 0 requisitos descubiertos después de la planificación | En cada planificación desde el 21/11/2026 |
+| Proceso de gestión del alcance: todo cambio detectado dentro del sprint entra como ítem nuevo del backlog, se estima en Jira y se prioriza en el refinamiento, sin desplazar historias comprometidas | Fernando Chaupis | 0 historias agregadas al sprint en curso sin estimación | Desde el 21/11/2026 |
+| Proceso de validación con usuarios: agendar la sesión con usuarios reales a mitad del sprint, no al cierre, para tener tiempo de aplicar las mejoras | Fernando Chaupis | Sesión realizada al menos 7 días antes del cierre del sprint | En cada sprint desde el 21/11/2026 |
+| Proceso de integración: cambiar a `main` solo por Pull Request con CI, Tests y la puerta de calidad de SonarCloud en verde (regla de protección de rama) | Fernando Chaupis | 0 commits directos a `main` y 0 puertas de calidad en rojo | Desde el 21/11/2026 |
+| Definition of Done: agregar la revisión de flujos de punta a punta (crear, generar, cancelar, desactivar) y la actualización del documento afectado en el mismo Pull Request | Fernando Chaupis | 100 % de Pull Requests con la lista de flujos revisada y su documento actualizado | Desde el 21/11/2026 |
+| Proceso de preparación del entorno: crear y probar las cuentas externas (Render, Vercel, SonarCloud) en la primera semana del sprint que las necesita | Fernando Chaupis | Cuentas operativas antes del día 5 del sprint | En el siguiente sprint con despliegue |
 
 ---
 
@@ -70,5 +70,6 @@ El despliegue depende de cuentas externas (Render y Vercel) que debieron prepara
 | Versión | Fecha | Autor | Descripción |
 |---|---|---|---|
 | 1.0.0 | 20/11/2026 | Fernando Rodrigo Chaupis Espinoza | Retrospectiva del Sprint 4, con los aprendizajes de la prueba de usabilidad |
+| 1.1.0 | 04/12/2026 | Fernando Rodrigo Chaupis Espinoza | Observación de la Inspección 05: acciones de mejora redactadas sobre los procesos del equipo |
 
 [← Volver al README Principal](../../../README.md)

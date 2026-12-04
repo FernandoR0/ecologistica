@@ -304,8 +304,8 @@ Cada documento tiene un enlace de regreso a este README. Resumen de carpetas en 
 
 ### Sprint 4 (Inspección 05)
 
-- [01 Revisión del Sprint V_1_0_0](docs/03%20Inplementaci%C3%B3n/Sprint%204/01%20Revisi%C3%B3n%20del%20Sprint%20V_1_0_0.md)
-- [02 Retrospectiva del Sprint V_1_0_0](docs/03%20Inplementaci%C3%B3n/Sprint%204/02%20Retrospectiva%20del%20Sprint%20V_1_0_0.md)
+- [01 Revisión del Sprint V_1_1_0](docs/03%20Inplementaci%C3%B3n/Sprint%204/01%20Revisi%C3%B3n%20del%20Sprint%20V_1_1_0.md)
+- [02 Retrospectiva del Sprint V_1_1_0](docs/03%20Inplementaci%C3%B3n/Sprint%204/02%20Retrospectiva%20del%20Sprint%20V_1_1_0.md)
 - [03 Analisis PlayWrigth V_1_0_0](docs/03%20Inplementaci%C3%B3n/Sprint%204/03%20Analisis%20PlayWrigth%20V_1_0_0.md)
 - [04 Usabilidad V_1_0_0](docs/03%20Inplementaci%C3%B3n/Sprint%204/04%20Usabilidad%20V_1_0_0.md)
 
