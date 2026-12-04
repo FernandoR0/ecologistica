@@ -238,11 +238,11 @@ la suite creció a 84/84 (28 casos por navegador).
 
 ## Video explicativo
 
-Video de demostración del sistema (máximo 5 minutos):
-**[ecologistica-demo.mp4](https://github.com/FernandoR0/ecologistica/releases/download/v1.0.0/ecologistica-demo.mp4)**
+Video final del proyecto: elevator pitch y demostración funcional.
+**[EcoLogistica - Video del proyecto.mp4](<docs/05 Video proyecto/EcoLogistica - Video del proyecto.mp4>)**
 
-Recorrido: inicio de sesión, gestión de pedidos y flota, generación de rutas en el mapa, re-optimización ante un
-incidente, dashboard, reporte de sostenibilidad con PDF y administración.
+Versión anterior del video de demostración:
+[ecologistica-demo.mp4](https://github.com/FernandoR0/ecologistica/releases/download/v1.0.0/ecologistica-demo.mp4)
 
 ## Documentación por fases
 
