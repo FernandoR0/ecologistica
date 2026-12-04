@@ -19,6 +19,14 @@ frontend/coverage/
 .env.*
 !.env.example
 
+# Temporales, respaldos y registros
+*~
+*.bak
+*.swp
+*.tmp
+*.log
+.vercel/
+
 # IDE / SO
 .idea/
 .vscode/

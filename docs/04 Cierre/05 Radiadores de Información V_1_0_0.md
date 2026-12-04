@@ -6,7 +6,7 @@
 
 Los gráficos de burndown y burnup se construyeron con los story points de cada sprint registrados en Jira
 ([Artefactos Jira V_1_2_0](<../02 Planificación/02 Artefactos Jira V_1_2_0.md>), sección de sprints). El tablero
-Kanban es la captura real del tablero de Jira.
+Kanban y los informes de velocidad, de sprint y de trabajo hecho son capturas reales de Jira.
 
 - **1. Burndown Chart (Trabajo Restante):**
 
@@ -32,10 +32,38 @@ Kanban es la captura real del tablero de Jira.
 
   ![Tablero al cierre](<../02 Planificación/evidencias/evidencia-4-tablero-cierre.png>)
 
+  ![Tablero de Jira del Sprint 4](evidencias/jira-04-tablero-sprint-4.jpg)
+
   **Análisis de flujo y cuellos de botella identificados:** el tablero del Sprint 4 tiene cuatro columnas: To Do,
-  In Progress, In Review / QA y Done. El cuello de botella estuvo en In Review / QA: las tarjetas esperaban a que CI,
-  Tests y SonarCloud pasaran en verde, y en el Sprint 3 esa espera se convirtió en 19 hallazgos de calidad acumulados.
-  Al cierre, las 50 tarjetas del sprint (historias, habilitadores, subtareas y defectos) están en Done.
+  In Progress, In Review / QA y Done. Al cierre, las 50 tarjetas del sprint (historias, habilitadores, subtareas y
+  defectos) están en Done. El cuello de botella real estuvo en la integración: el código esperaba a que CI, Tests y
+  SonarCloud pasaran en verde, y en el Sprint 3 esa espera se convirtió en 19 hallazgos de calidad acumulados. Ese
+  cuello se ve en el historial de GitHub Actions, no en el tablero, porque las tarjetas no se movieron a diario (ver
+  la sección siguiente).
+
+## Evidencia de los reportes de Jira
+
+- **Informe de velocidad (sprints cerrados):**
+
+  ![Velocidad en Jira](evidencias/jira-02-velocidad.jpg)
+
+  Jira registra 22, 21 y 13 SP completados en los Sprints 1, 2 y 3, con un promedio de 18,67 SP. Coincide con lo
+  reportado en las revisiones de cada sprint. El Sprint 4 no aparece porque al corte sigue activo en Jira.
+- **Informe del Sprint 3:**
+
+  ![Informe del Sprint 3](evidencias/jira-03-informe-sprint-3.jpg)
+
+  Terminadas: US-009 (8 SP) y ENB-003 (5 SP). Sin completar: US-008 y US-010 (5 SP cada una), que pasaron al Sprint 4.
+- **Gráfica de trabajo hecho del Sprint 4:**
+
+  ![Trabajo hecho del Sprint 4](evidencias/jira-01-trabajo-hecho-sprint-4.jpg)
+
+  La gráfica muestra que las historias se agregaron al sprint y se marcaron como terminadas casi en el mismo momento
+  (19 y 20/11), en lugar de avanzar día a día. El trabajo sí se hizo durante el sprint, como muestran los commits y
+  las ejecuciones de GitHub Actions, pero el tablero se actualizó en bloque al final. Por eso los gráficos de
+  burndown y burnup de este reporte se construyeron por sprint a partir de los story points, y no con los diarios de
+  Jira. La lección quedó registrada en el reporte de lecciones aprendidas: mover la tarjeta en el momento en que
+  cambia de estado, para que el radiador muestre el atraso cuando todavía se puede corregir.
 
 ## 4. Mood Chart (Estado de Ánimo del Equipo)
 

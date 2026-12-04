@@ -2,7 +2,7 @@
 
 # Tableros de Control Híbridos (Hybrid Dashboards)
 
-- **Proyecto:** EcoLogística - Optimizador de rutas sostenibles de última milla para DistriRápido S.A.C. | **Frecuencia de Actualización:** EVM y semáforo al cierre de cada sprint; tablero de Jira y GitHub Actions a diario; monitoreo de producción cada 6 horas | **Versión:** 1.0.0
+- **Proyecto:** EcoLogística - Optimizador de rutas sostenibles de última milla para DistriRápido S.A.C. | **Frecuencia de Actualización:** EVM y semáforo al cierre de cada sprint; GitHub Actions en cada push; tablero de Jira por sprint (en el Sprint 4 se actualizó en bloque al final); monitoreo de producción cada 6 horas | **Versión:** 1.0.0
 
 ## 1. Justificación de Métricas (Principio Less is More)
 
