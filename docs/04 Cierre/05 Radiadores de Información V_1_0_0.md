@@ -2,30 +2,40 @@
 
 # Radiadores de Información (Information Radiators)
 
-- **Proyecto:** EcoLogística - Optimizador de rutas sostenibles de última milla para DistriRápido S.A.C. | **Marco Ágil Utilizado:** Scrum dentro de un enfoque híbrido (fases predictivas de inicio, planificación y cierre); 4 sprints gestionados en Jira Software | **Versión:** 1.0.0
+- **Proyecto:** EcoLogística - Optimizador de rutas sostenibles de última milla para DistriRápido S.A.C. | **Marco Ágil Utilizado:** Scrum dentro de un enfoque híbrido (fases predictivas de inicio, planificación y cierre); 4 sprints gestionados en Jira Software | **Versión:** 1.1.0
 
-Los gráficos de burndown y burnup se construyeron con los story points de cada sprint registrados en Jira
-([Artefactos Jira V_1_2_0](<../02 Planificación/02 Artefactos Jira V_1_2_0.md>), sección de sprints). El tablero
-Kanban y los informes de velocidad, de sprint y de trabajo hecho son capturas reales de Jira.
+El burndown y el burnup corresponden a un solo sprint, el Sprint 4 (30/10 - 19/11/2026), que es el último y el de
+mayor carga. Se construyeron día a día con la fecha en que Jira registra el cierre de cada historia y habilitador
+(campo de resolución), sin estimar ni completar datos. El tablero Kanban y los informes de velocidad, de sprint y de
+trabajo hecho son capturas reales de Jira.
 
 - **1. Burndown Chart (Trabajo Restante):**
 
-  ![Burndown Chart](evidencias/05-burndown.png)
+  ![Burndown del Sprint 4](evidencias/05-burndown-sprint-4.png)
 
-  **Análisis de velocidad y tasa de finalización:** la tasa ideal era de 25,5 SP por sprint (102 SP en 4 sprints). Los
-  Sprints 1 y 2 quemaron 22 y 21 SP, algo por debajo de la ideal pero exactamente lo comprometido. En el Sprint 3 la
-  línea real se separa de la ideal: quedaron 46 SP cuando la ideal marcaba 25,5. El Sprint 4 quemó 46 SP y llevó el
-  restante a 0 en la fecha planificada. La velocidad promedio (25,5 SP) coincide con la ideal, pero con una
-  variabilidad alta (13 a 46 SP), que es justamente lo que el radiador mostró a tiempo.
+  | Fecha | Ideal restante (SP) | Real restante (SP) | Registro en Jira |
+  |---|--:|--:|---|
+  | 30/10 (inicio) | 46,0 | 46 | Sprint iniciado con 36 SP comprometidos y 10 SP del Sprint 3 |
+  | 06/11 | 30,7 | 46 | Sin cambios de estado |
+  | 13/11 | 15,3 | 46 | Sin cambios de estado |
+  | 19/11 (fin) | 3,1 | 2 | 10 ítems cerrados entre las 23:04 y las 23:05 (44 SP) |
+  | 20/11 | 0,0 | 0 | ENB-007, evaluación de usabilidad, cerrada a las 16:11 (2 SP) |
+
+  **Análisis de velocidad y tasa de finalización:** la tasa ideal era de 3,07 SP por día laborable (46 SP en 15 días).
+  La línea real se queda plana en 46 SP durante todo el sprint y cae casi a cero el último día. El trabajo sí se hizo
+  durante el sprint, como muestran los commits y las ejecuciones de GitHub Actions, pero el tablero no se actualizó a
+  medida que avanzaba. El radiador, por eso, no sirvió para lo que debía: avisar del atraso cuando todavía se podía
+  corregir. La velocidad final fue de 46 SP, frente a 22, 21 y 13 de los sprints anteriores.
 - **2. Burnup Chart (Trabajo Completado y Cambios de Alcance):**
 
-  ![Burnup Chart](evidencias/06-burnup.png)
+  ![Burnup del Sprint 4](evidencias/06-burnup-sprint-4.png)
 
-  **Análisis de crecimiento de alcance vs. trabajo aceptado:** la línea de alcance se mantiene en 102 SP porque el
-  cambio de alcance del Sprint 4 (campos del enunciado oficial, módulo de clientes, rol AUDITOR y bloqueo a los
+  **Análisis de crecimiento de alcance vs. trabajo aceptado:** la línea de alcance se mantiene en 46 SP porque el
+  cambio de alcance del sprint (campos del enunciado oficial, módulo de clientes, rol AUDITOR y bloqueo a los
   3 intentos) se absorbió dentro de las historias existentes sin re-estimar. Ese trabajo no aparece en el gráfico, pero
-  sí en las horas: el Sprint 4 tomó 110 h en lugar de 80. La lección es que un burnup sin re-estimación esconde el
-  crecimiento real del alcance.
+  sí en las horas: el sprint tomó 110 h en lugar de 80. El trabajo aceptado llega a 44 SP el 19/11 y a 46 SP el 20/11,
+  un día después del fin del sprint. Dos lecciones: un burnup sin re-estimación esconde el crecimiento real del
+  alcance, y un tablero que no se mueve a diario deja al burnup sin información hasta el final.
 - **3. Task Board / Tablero Kanban:**
 
   ![Task Board](<../02 Planificación/evidencias/evidencia-4-tablero.png>)
@@ -58,12 +68,10 @@ Kanban y los informes de velocidad, de sprint y de trabajo hecho son capturas re
 
   ![Trabajo hecho del Sprint 4](evidencias/jira-01-trabajo-hecho-sprint-4.jpg)
 
-  La gráfica muestra que las historias se agregaron al sprint y se marcaron como terminadas casi en el mismo momento
-  (19 y 20/11), en lugar de avanzar día a día. El trabajo sí se hizo durante el sprint, como muestran los commits y
-  las ejecuciones de GitHub Actions, pero el tablero se actualizó en bloque al final. Por eso los gráficos de
-  burndown y burnup de este reporte se construyeron por sprint a partir de los story points, y no con los diarios de
-  Jira. La lección quedó registrada en el reporte de lecciones aprendidas: mover la tarjeta en el momento en que
-  cambia de estado, para que el radiador muestre el atraso cuando todavía se puede corregir.
+  Es la vista de Jira de los mismos datos del burndown y el burnup de la sección 1: las historias se agregaron al
+  sprint y se marcaron como terminadas casi en el mismo momento (19 y 20/11), en lugar de avanzar día a día. La
+  lección quedó registrada en el reporte de lecciones aprendidas: mover la tarjeta en el momento en que cambia de
+  estado, para que el radiador muestre el atraso cuando todavía se puede corregir.
 
 ## 4. Mood Chart (Estado de Ánimo del Equipo)
 
@@ -118,5 +126,6 @@ para un equipo de una sola persona.
 | Versión | Fecha | Autor | Descripción |
 |---|---|---|---|
 | 1.0.0 | 04/12/2026 | Fernando Rodrigo Chaupis Espinoza | Radiadores de información del proyecto: burndown, burnup, tablero Kanban, mood chart y retrospectivas |
+| 1.1.0 | 04/12/2026 | Fernando Rodrigo Chaupis Espinoza | Observaciones de la sustentación final: burndown y burnup de un solo sprint (Sprint 4), día a día, con las fechas de cierre registradas en Jira |
 
 [⬅️ Volver al README Principal](../../README.md)

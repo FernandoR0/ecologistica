@@ -2,11 +2,55 @@
 
 # Reporte de Variación (Variance Report)
 
-- **Proyecto:** EcoLogística - Optimizador de rutas sostenibles de última milla para DistriRápido S.A.C. | **Periodo Reportado:** 02/09/2026 - 04/12/2026 (proyecto completo, con detalle del Sprint 3, el Sprint 4 y el cierre) | **Fecha de Corte:** 04/12/2026 | **Versión:** 1.0.0
+- **Proyecto:** EcoLogística - Optimizador de rutas sostenibles de última milla para DistriRápido S.A.C. | **Periodo Reportado:** 02/09/2026 - 04/12/2026 (proyecto completo, con detalle del Sprint 3, el Sprint 4 y el cierre) | **Fecha de Corte:** 04/12/2026 | **Versión:** 1.1.0
 
 Línea base: [Presupuesto del proyecto V_1_1_0](<../02 Planificación/04 Presupuesto del proyecto V_1_1_0.md>) y
 [Cronograma de sprints V_1_1_0](<../02 Planificación/05 Cronograma de sprints V_1_1_0.md>). Los valores en USD se
 calculan en el [reporte EVM](<03 Reporte de Análisis de Valor Ganado - EVM V_1_0_0.md>).
+
+## Tabla comparativa: planificado frente a real
+
+Resumen de las diferencias al corte (04/12/2026). Todos los valores reales salen de Jira, del repositorio y de las
+horas registradas por sprint.
+
+| Dimensión | Indicador | Planificado | Real | Diferencia |
+|---|---|--:|--:|--:|
+| Cronograma | Story points del backlog terminados | 102 | 102 | 0 |
+| Cronograma | Story points terminados en el Sprint 3 | 23 | 13 | −10 |
+| Cronograma | Story points terminados en el Sprint 4 | 36 | 46 | +10 |
+| Cronograma | Hitos cumplidos en la fecha planificada | 8 | 6 | −2 |
+| Cronograma | Cierre del H7 (Sprint 4, SUS y documentación) | 19/11/2026 | 20/11/2026 | +1 día |
+| Cronograma | Valor ganado acumulado (EV frente a PV) | USD 4 004,00 | USD 3 918,40 | −USD 85,60 (SPI 0,98) |
+| Costo | Horas de trabajo | 360 h | 405 h | +45 h (+12,5 %) |
+| Costo | Recursos humanos | USD 3 820,00 | USD 4 270,00 | +USD 450,00 |
+| Costo | Infraestructura | USD 184,00 | USD 120,00 | −USD 64,00 |
+| Costo | Costo total (AC frente a BAC) | USD 4 004,00 | USD 4 390,00 | +USD 386,00 (+9,6 %) |
+| Costo | Reserva de contingencia usada | USD 0,00 | USD 386,00 | 80,3 % de USD 480,48 |
+| Calidad | Cobertura de pruebas del backend | ≥ 80 % | 95 % | +15 puntos |
+| Calidad | Cobertura de pruebas del frontend | ≥ 80 % | 99 % | +19 puntos |
+| Calidad | Violaciones WCAG 2.1 AA | 0 | 0 | 0 |
+| Calidad | Puntaje SUS | ≥ 68 | 84,5 | +16,5 |
+| Calidad | Motor con 150 pedidos y 15 vehículos | ≤ 45 s | 30 s | −15 s |
+| Calidad | p95 de la API en producción | < 500 ms | 751 - 861 ms | +251 a +361 ms |
+| Calidad | Defectos abiertos al cierre | 0 | 0 (5 defectos en Jira, la puerta de calidad del 20/11 y 4 flujos inconsistentes, todos corregidos) | 0 |
+
+## Avance registrado por periodo
+
+Cómo se fue abriendo la diferencia a lo largo del proyecto. Cada fila es el resultado al terminar ese periodo.
+
+| Periodo | SP plan | SP real | Dif. SP | Horas plan | Horas real | Dif. h | PV (USD) | EV (USD) | AC (USD) | SV (USD) | CV (USD) | SPI acum. | CPI acum. |
+|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|:-:|:-:|
+| Inicio y planificación (al 15/09) | - | - | - | 60 | 60 | 0 | 692,00 | 692,00 | 680,00 | 0,00 | +12,00 | 1,00 | 1,02 |
+| Sprint 1 (al 15/09) | 22 | 22 | 0 | 60 | 60 | 0 | 620,00 | 620,00 | 620,00 | 0,00 | 0,00 | 1,00 | 1,01 |
+| Sprint 2 (al 29/09) | 21 | 21 | 0 | 70 | 70 | 0 | 806,00 | 806,00 | 790,00 | 0,00 | +16,00 | 1,00 | 1,01 |
+| Sprint 3 (al 29/10) | 23 | 13 | −10 | 70 | 70 | 0 | 786,00 | 444,26 | 770,00 | −341,74 | −325,74 | 0,88 | 0,90 |
+| Sprint 4 (al 19/11) | 36 | 46 | +10 | 80 | 110 | +30 | 886,00 | 1 227,74 | 1 185,00 | +341,74 | +42,74 | 1,00 | 0,94 |
+| Cierre (al 04/12) | 7 reportes, video y sustentación | 60 % | −40 % | 20 | 35 | +15 | 214,00 | 128,40 | 345,00 | −85,60 | −216,60 | 0,98 | 0,89 |
+| **Total** | **102** | **102** | **0** | **360** | **405** | **+45** | **4 004,00** | **3 918,40** | **4 390,00** | **−85,60** | **−471,60** | **0,98** | **0,89** |
+
+**Lectura.** Hasta el Sprint 2 no hubo diferencias. La desviación de cronograma nace en el Sprint 3 (−10 SP) y la de
+costo en el Sprint 4 (+30 h), cuando se recuperaron esos puntos con horas extra. El cierre suma otras 15 h. El
+detalle de cada dimensión está en las secciones siguientes.
 
 ## 1. Variación de Cronograma
 
@@ -45,5 +89,6 @@ calculan en el [reporte EVM](<03 Reporte de Análisis de Valor Ganado - EVM V_1_
 | Versión | Fecha | Autor | Descripción |
 |---|---|---|---|
 | 1.0.0 | 04/12/2026 | Fernando Rodrigo Chaupis Espinoza | Reporte de variación de cronograma, costo y calidad al cierre |
+| 1.1.0 | 04/12/2026 | Fernando Rodrigo Chaupis Espinoza | Observaciones de la sustentación final: tabla comparativa planificado frente a real y avance registrado por periodo |
 
 [⬅️ Volver al README Principal](../../README.md)
